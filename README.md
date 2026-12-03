@@ -4,11 +4,19 @@
 
 **線上網址：** https://tengrip.github.io
 **GitHub repo：** `TengRip/tengrip.github.io`（公開，預設分支 `main`）
-**版次：** v7.2（新增 Polylo 卡片、Scriblo Android 改審核中）
-**日期：** 2026-11-09（台北時間）
-**狀態：** 已上架 24 張 App 卡片、即將推出 1 張卡片、網站作品 12 張
+**版次：** v7.3（新增 Alleylo 卡片、Polylo 換 App Store 連結、Scriblo 搬進已上架）
+**日期：** 2026-12-03（台北時間）
+**狀態：** 已上架 26 張 App 卡片、即將推出 0 張（區塊已移除）、網站作品 12 張
 
 ---
+
+## 2026-12-03 v7.3：新增 Alleylo 卡片、Polylo 換 App Store 連結、Scriblo 搬進已上架
+
+- 盤點方式：iTunes lookup 列出開發者帳號所有公開 iOS App（21 支）、curl 逐一查 Play 公開頁，跟首頁卡片比對。
+- **Alleylo 新增卡片**（寵物＋遊戲分類）：iOS 1.0 於 2026-11-30 公開（id6840238135）放 App Store 真連結；Android 仍在封測、Play 頁 404，比照 Readlo/Tracklo 不放 Play 徽章。icon 由 Alleylo/store/app-icon.png 以 ffmpeg 縮 180×180。`site.js` 四語新增 `name39`。
+- **Polylo**：iOS 1.0.29 已於 2026-11-20 公開（id6826540918），「App Store 審核中」換成真連結。
+- **Scriblo 搬進已上架**：Android 已公開（Play 頁 200）；iOS 1.0 在 ASC 仍是 `REJECTED`，依 10/14 規則標「App Store 審核中」。「即將推出」區已無作品，整段移除（`upcoming*` 翻譯字串與 `.app-coming` 樣式保留，之後有新作品可再放回）。
+- 已上架 24 → 26、`#result-count` 36 → 38；`tests/site.test.cjs` 數字同步，原本檢查即將推出徽章的斷言改為檢查 Scriblo 的審核中徽章；`npm test` 8 項全過，本機截圖確認卡片正常。
 
 ## 2026-11-09 v7.2：新增 Polylo 卡片、Scriblo Android 改審核中
 
