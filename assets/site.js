@@ -142,6 +142,16 @@ const copy = {
     "roadguardTitle": "RoadGuard — 行車蒐證工具 | MaxTeng",
     "pixzapTitle": "PixZap — 全能照片編輯器 | MaxTeng",
     "sniffloTitle": "Snifflo — 寵物食品成分掃描 | MaxTeng",
+    "scoopSummary": "打開手機就是會呼吸的小魚缸：夜市撈金魚、配種收藏、佈置缸景，離線也能靜靜看魚。",
+    "scoopAudience": "想在忙碌之間喘口氣、喜歡金魚與水族造景，或睡前想看點安靜畫面的你。",
+    "scoopPrice": "免費遊玩（含廣告）；可選購一次性買斷「支持者包」，去除廣告並解鎖專屬缸景。",
+    "scoopPrivacy": "不需註冊帳號，遊戲資料只存在手機裡；廣告與買斷服務會處理的資料，請見隱私政策。",
+    "scoopScreenshot": "缸好 App 實際遊戲畫面",
+    "scoopBenefit0": "夜市撈金魚：紙網手感，太急或泡太久網子都會破。",
+    "scoopBenefit1": "配種與圖鑑：遺傳花色、突變與奇蹟品種，49 格圖鑑慢慢收集。",
+    "scoopBenefit2": "佈置與放空：11 款缸景、170+ 擺飾，觀賞、拍照與睡前模式。",
+    "scoopComing": "即將在 App Store 與 Google Play 推出",
+    "scooploTitle": "缸好 Tank You — 夜市撈金魚與療癒小魚缸 | MaxTeng",
     "appStoreReview": "App Store 審核中"
   },
   "en": {
@@ -285,6 +295,16 @@ const copy = {
     "roadguardTitle": "RoadGuard — Dashcam evidence tools | MaxTeng",
     "pixzapTitle": "PixZap — Photo editor & GIF | MaxTeng",
     "sniffloTitle": "Snifflo — Pet food ingredient scanner | MaxTeng",
+    "scoopSummary": "A living pocket fish tank: scoop goldfish at the night market, breed and collect, decorate your tank, and relax offline.",
+    "scoopAudience": "Anyone who wants a quiet break in a busy day, loves goldfish and aquascaping, or likes calm visuals before bed.",
+    "scoopPrice": "Free to play with ads. An optional one-time Supporter Pack removes ads and unlocks an exclusive scenery.",
+    "scoopPrivacy": "No account needed and game data stays on your phone. See the privacy policy for what the ad and purchase services process.",
+    "scoopScreenshot": "Tank You app gameplay screenshot",
+    "scoopBenefit0": "Night market scooping with a paper scoop that tears if you rush or soak it too long.",
+    "scoopBenefit1": "Breeding with inherited colors, mutations, and Miracle Breeds, plus a 49-entry Collection.",
+    "scoopBenefit2": "11 sceneries, 170+ decor items, and View, Photo, and Bedtime modes.",
+    "scoopComing": "Coming soon to the App Store and Google Play",
+    "scooploTitle": "Tank You — Cozy goldfish tank | MaxTeng",
     "appStoreReview": "App Store under review"
   },
   "ja": {
@@ -428,6 +448,16 @@ const copy = {
     "roadguardTitle": "RoadGuard — ドラレコ証拠保存ツール | MaxTeng",
     "pixzapTitle": "PixZap — 写真編集・GIF作成 | MaxTeng",
     "sniffloTitle": "Snifflo — ペットフード原材料スキャン | MaxTeng",
+    "scoopSummary": "スマホを開けば呼吸する小さな水槽。夜市の金魚すくい、交配と図鑑、水槽レイアウトをオフラインでのんびり。",
+    "scoopAudience": "忙しい毎日にひと息つきたい方、金魚やアクアリウムが好きな方、寝る前に静かな画面を眺めたい方。",
+    "scoopPrice": "基本無料（広告あり）。買い切りの「サポーターパック」で広告を外し、限定背景を解放できます。",
+    "scoopPrivacy": "アカウント登録は不要で、ゲームデータは端末内に保存されます。広告・購入サービスが扱うデータはプライバシーポリシーをご覧ください。",
+    "scoopScreenshot": "ありがとウオのゲーム画面",
+    "scoopBenefit0": "夜市の金魚すくい：急いだり浸けすぎたりするとポイが破れます。",
+    "scoopBenefit1": "交配と図鑑：色の遺伝、突然変異、奇跡の品種、49枠の図鑑。",
+    "scoopBenefit2": "11種の背景と170以上の飾り、観賞・写真・おやすみモード。",
+    "scoopComing": "App Store と Google Play で近日公開",
+    "scooploTitle": "ありがとウオ — 癒しの金魚水槽 | MaxTeng",
     "appStoreReview": "App Store 審査中"
   },
   "ko": {
@@ -571,6 +601,16 @@ const copy = {
     "roadguardTitle": "RoadGuard — 블랙박스 증거 저장 도구 | MaxTeng",
     "pixzapTitle": "PixZap — 사진 편집·GIF 제작 | MaxTeng",
     "sniffloTitle": "Snifflo — 반려동물 식품 성분 스캔 | MaxTeng",
+    "scoopSummary": "열면 숨 쉬는 작은 금붕어 어항. 야시장 금붕어 건지기, 교배와 도감, 어항 꾸미기를 오프라인으로 편안하게.",
+    "scoopAudience": "바쁜 하루 중 잠시 쉬고 싶은 분, 금붕어와 수족관을 좋아하는 분, 잠들기 전 조용한 화면을 보고 싶은 분.",
+    "scoopPrice": "무료 플레이(광고 포함). 1회 구매 「서포터 팩」으로 광고를 제거하고 전용 배경을 해금할 수 있어요.",
+    "scoopPrivacy": "계정이 필요 없고 게임 데이터는 휴대폰에만 저장됩니다. 광고·구매 서비스가 처리하는 데이터는 개인정보처리방침을 확인하세요.",
+    "scoopScreenshot": "고마워항 게임 화면",
+    "scoopBenefit0": "야시장 금붕어 건지기: 서두르거나 오래 담그면 종이 뜰채가 찢어져요.",
+    "scoopBenefit1": "교배와 도감: 색 유전, 돌연변이, 기적의 품종, 49칸 도감.",
+    "scoopBenefit2": "11종 배경과 170개 이상의 장식, 감상·사진·수면 모드.",
+    "scoopComing": "App Store와 Google Play 출시 예정",
+    "scooploTitle": "고마워항 — 힐링 금붕어 어항 | MaxTeng",
     "appStoreReview": "App Store 심사 중"
   }
 };
