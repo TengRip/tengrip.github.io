@@ -4,11 +4,18 @@
 
 **線上網址：** https://tengrip.github.io
 **GitHub repo：** `TengRip/tengrip.github.io`（公開，預設分支 `main`）
-**版次：** v7.3（新增 Alleylo 卡片、Polylo 換 App Store 連結、Scriblo 搬進已上架）
+**版次：** v7.4（新增缸好 Tank You 卡片與產品介紹頁）
 **日期：** 2026-12-03（台北時間）
 **狀態：** 已上架 26 張 App 卡片、即將推出 0 張（區塊已移除）、網站作品 12 張
 
 ---
+
+## 2026-12-06 v7.4：新增缸好 Tank You 卡片與產品介紹頁
+
+- 缸好 iOS 1.0 已過審上架（asc：READY_FOR_SALE；`apps.apple.com/tw/app/id6842832956` 回 200；買斷包 scooplo_supporter APPROVED）。Android 還在封閉測試（Play 頁 404），照 Alleylo 慣例不放 Google Play 徽章。
+- 已上架區新增 `#scooplo` 卡片（寵物＋遊戲分類、App Store 徽章、了解產品、隱私政策），`name40` 四語名稱（ありがとウオ／고마워항 沿用 iOS 在地名）。
+- 一起上線 12/4 做好的產品介紹頁 `apps/scooplo/`（c303d60），「即將推出」徽章改成 App Store 真連結。
+- 數字同步：App 26→27、作品 38→39，測試同步，`npm test` 8/8。
 
 ## 2026-12-03 v7.3：新增 Alleylo 卡片、Polylo 換 App Store 連結、Scriblo 搬進已上架
 
