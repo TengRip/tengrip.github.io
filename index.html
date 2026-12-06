@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MaxTeng — 獨立 App 與 Web 開發者</title>
 <meta name="description" content="MaxTeng 打造實用、好玩的 Android、iOS App 與 Web 工具：影像 AI、寵物照護、日常工具與遊戲。">
-<meta name="theme-color" content="#101828">
+<meta name="theme-color" content="#5fa97f">
 <link rel="canonical" href="https://tengrip.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
 <meta property="og:title" content="MaxTeng — 獨立 App 與 Web 開發者">
 <meta property="og:description" content="探索 MaxTeng 的 Android、iOS App 與 Web 工具。">
 <meta property="og:url" content="https://tengrip.github.io/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:image" content="https://tengrip.github.io/assets/og-cover.png">
 <meta property="og:image:width" content="1200">
@@ -27,6 +27,7 @@
 </script>
 </head>
 <body data-page="home">
+<div class="awning" aria-hidden="true"></div>
 <div class="wrap">
 <a class="skip-link" href="#top" data-i18n="skip">跳到主要內容</a>
 <header class="site-header">
@@ -48,7 +49,11 @@
 </header>
 <main id="top" tabindex="-1">
 <section class="hero" aria-labelledby="hero-title">
+<div class="hero-sign">
+<span class="hero-sign-name" aria-hidden="true">MaxTeng</span>
 <p class="eyebrow" data-i18n="heroEyebrow">獨立開發者 · 台灣</p>
+</div>
+<div class="hero-notice">
 <h1 id="hero-title" data-i18n="heroTitle">把日常的不便與需求，化成好用的 App 與 Web 工具。</h1>
 <p class="hero-copy" data-i18n="heroCopy">MaxTeng 專注打造容易上手、能解決真實問題的 Android、iOS App 與 Web 工具。</p>
 <div class="hero-actions">
@@ -69,6 +74,7 @@
 <span data-i18n="statPlatforms">跨平台產品</span>
 </div>
 </div>
+</div>
 </section>
 <section class="section" aria-labelledby="featured-title">
 <div class="section-heading">
@@ -80,63 +86,63 @@
 </div>
 <div class="featured-grid">
 <article class="featured-card">
-<a class="featured-visual" href="/apps/roadguard/">
-<img src="/assets/screenshots/roadguard.webp" width="1000" height="449" alt="RoadGuard App 實際操作畫面" data-i18n-alt="roadguardScreenshot" loading="lazy">
+<a class="featured-visual" href="/apps/talklo/">
+<img src="/assets/screenshots/talklo.webp" width="555" height="1171" alt="Talklo App 實際畫面" data-i18n-alt="talkloScreenshot" loading="lazy">
 </a>
 <div class="featured-content">
 <div class="featured-identity">
-<img src="/assets/icons/roadguard.png" width="52" height="52" alt="" loading="lazy">
-<h3>RoadGuard</h3>
+<img src="/assets/icons/talklo.png" width="52" height="52" alt="" loading="lazy">
+<h3>Talklo</h3>
 </div>
-<p data-i18n="roadguardSummary">把行車影片中需要保留的細節，整理成清楚的畫面與片段。</p>
+<p data-i18n="talkloSummary">一張照片加一段台詞，讓貓狗和動漫角色開口說話，自動做出嘴型同步的短影片。</p>
 <div class="featured-actions">
-<a class="detail-link" href="/apps/roadguard/">
+<a class="detail-link" href="/apps/talklo/">
 <span data-i18n="details">了解產品</span>
 <span aria-hidden="true">↗</span>
 </a>
-<a href="#roadguard" class="download-jump">
+<a href="#talklo" class="download-jump">
 <span data-i18n="viewCard">查看下載入口</span>
 </a>
 </div>
 </div>
 </article>
 <article class="featured-card">
-<a class="featured-visual" href="/apps/pixzap/">
-<img src="/assets/screenshots/pixzap.webp" width="555" height="1200" alt="PixZap App 實際操作畫面" data-i18n-alt="pixzapScreenshot" loading="lazy">
+<a class="featured-visual" href="/apps/scooplo/">
+<img src="/assets/screenshots/scooplo.webp" width="555" height="1200" alt="" data-i18n-alt="scooploScreenshot" loading="lazy">
 </a>
 <div class="featured-content">
 <div class="featured-identity">
-<img src="/assets/icons/pixzap.png" width="52" height="52" alt="" loading="lazy">
-<h3>PixZap</h3>
+<img src="/assets/icons/scooplo.png" width="52" height="52" alt="" loading="lazy">
+<h3>缸好 Tank You</h3>
 </div>
-<p data-i18n="pixzapSummary">壓縮、編輯、GIF 與 AI 工具，讓照片處理少一點來回切換。</p>
+<p data-i18n="scoopSummary">打開手機就是會呼吸的小魚缸：夜市撈金魚、配種收藏、佈置缸景，離線也能靜靜看魚。</p>
 <div class="featured-actions">
-<a class="detail-link" href="/apps/pixzap/">
+<a class="detail-link" href="/apps/scooplo/">
 <span data-i18n="details">了解產品</span>
 <span aria-hidden="true">↗</span>
 </a>
-<a href="#pixzap" class="download-jump">
+<a href="#scooplo" class="download-jump">
 <span data-i18n="viewCard">查看下載入口</span>
 </a>
 </div>
 </div>
 </article>
 <article class="featured-card">
-<a class="featured-visual" href="/apps/snifflo/">
-<img src="/assets/screenshots/snifflo.webp" width="555" height="1200" alt="Snifflo App 實際操作畫面" data-i18n-alt="sniffloScreenshot" loading="lazy">
+<a class="featured-visual" href="/apps/alleylo/">
+<img src="/assets/screenshots/alleylo.webp" width="1000" height="474" alt="Alleylo 實際遊戲畫面" data-i18n-alt="alleyloScreenshot" loading="lazy">
 </a>
 <div class="featured-content">
 <div class="featured-identity">
-<img src="/assets/icons/snifflo.png" width="52" height="52" alt="" loading="lazy">
-<h3>Snifflo</h3>
+<img src="/assets/icons/alleylo.png" width="52" height="52" alt="" loading="lazy">
+<h3>Alleylo</h3>
 </div>
-<p data-i18n="sniffloSummary">拍下寵物食品成分標籤，整理貓狗需要留意的成分。</p>
+<p data-i18n="alleyloSummary">走進手繪的台灣巷弄，用 TNR 照顧街貓，一隻一隻幫牠們找到家。</p>
 <div class="featured-actions">
-<a class="detail-link" href="/apps/snifflo/">
+<a class="detail-link" href="/apps/alleylo/">
 <span data-i18n="details">了解產品</span>
 <span aria-hidden="true">↗</span>
 </a>
-<a href="#snifflo" class="download-jump">
+<a href="#alleylo" class="download-jump">
 <span data-i18n="viewCard">查看下載入口</span>
 </a>
 </div>
@@ -188,6 +194,7 @@
 <div class="app-grid">
 <div class="app app-dual" data-category="media tools" id="roadguard" data-platform="android ios">
 <img class="app-icon" src="assets/icons/roadguard.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name0" class="app-name">RoadGuard — 行車蒐證工具</h3>
 <div class="desc-cycle">
@@ -211,8 +218,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media play" id="snappuzzle" data-platform="android ios">
 <img class="app-icon" src="assets/icons/snappuzzle.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name1" class="app-name">SnapPuzzle — 照片拼圖大冒險</h3>
 <div class="desc-cycle">
@@ -232,8 +241,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="play" id="singlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/singlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name2" class="app-name">唱歌囉 Singlo — AI 卡拉 OK 神器</h3>
 <div class="desc-cycle">
@@ -253,8 +264,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media" id="pixzap" data-platform="android ios">
 <img class="app-icon" src="assets/icons/pixzap.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name3" class="app-name">PixZap — 全能照片編輯器</h3>
 <div class="desc-cycle">
@@ -278,8 +291,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets media" id="petsoul" data-platform="android ios">
 <img class="app-icon" src="assets/icons/petsoul.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name4" class="app-name">PetSoul — 寵物情緒 AI 日記</h3>
 <div class="desc-cycle">
@@ -299,8 +314,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets" id="vitalo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/vitalo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name5" class="app-name">Chronlo — 貓狗慢性病照護百科</h3>
 <div class="desc-cycle">
@@ -320,8 +337,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets" id="oddlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/oddlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name6" class="app-name">Oddlo — 貓咪行為觀察速查</h3>
 <div class="desc-cycle">
@@ -341,8 +360,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets" id="chowlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/chowlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name7" class="app-name">Chowlo — 貓咪換糧排程與記帳</h3>
 <div class="desc-cycle">
@@ -362,8 +383,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets" id="growlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/growlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name8" class="app-name">Growlo — 貓咪成長紀錄相簿</h3>
 <div class="desc-cycle">
@@ -383,8 +406,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="play tools" id="ticklo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/ticklo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name11" class="app-name">Ticklo — 節拍器調音器練習計時器三器合一</h3>
 <div class="desc-cycle">
@@ -404,8 +429,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="spendlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/spendlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name12" class="app-name">Spendlo — 日韓購物退稅助手</h3>
 <div class="desc-cycle">
@@ -425,8 +452,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="polylo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/polylo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name38" class="app-name">Polylo — 影片跟讀・單字・AI 會話</h3>
 <div class="desc-cycle">
@@ -446,8 +475,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets play" id="scooplo" data-platform="ios">
 <img class="app-icon" src="assets/icons/scooplo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name40" class="app-name">缸好 Tank You — 療癒小魚缸</h3>
 <div class="desc-cycle">
@@ -470,8 +501,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets play" id="alleylo" data-platform="ios">
 <img class="app-icon" src="assets/icons/alleylo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name39" class="app-name">Alleylo — 巷貓救援隊</h3>
 <div class="desc-cycle">
@@ -485,13 +518,19 @@
 <a class="store-badge" href="https://apps.apple.com/tw/app/id6840238135" target="_blank" rel="noopener">App Store</a>
 </div>
 <div class="card-meta">
+<a class="detail-link" href="/apps/alleylo/">
+<span data-i18n="details">了解產品</span>
+<span aria-hidden="true">↗</span>
+</a>
 <a class="privacy-link" href="/privacy/alleylo/">
 <span data-i18n="privacy">隱私政策</span>
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media tools" id="scriblo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/scriblo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name25" class="app-name">Scriblo — 螢幕錄影標註工具</h3>
 <div class="desc-cycle">
@@ -511,8 +550,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media" id="talklo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/talklo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name13" class="app-name">Talklo — 讓寵物與動漫角色開口說話</h3>
 <div class="desc-cycle">
@@ -527,13 +568,19 @@
 <a class="store-badge" href="https://apps.apple.com/tw/app/talklo/id6791154789" target="_blank" rel="noopener">App Store</a>
 </div>
 <div class="card-meta">
+<a class="detail-link" href="/apps/talklo/">
+<span data-i18n="details">了解產品</span>
+<span aria-hidden="true">↗</span>
+</a>
 <a class="privacy-link" href="/privacy/talklo/">
 <span data-i18n="privacy">隱私政策</span>
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="play" id="cheatlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/cheatlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name14" class="app-name">Cheatlo — 遊戲金手指百科</h3>
 <div class="desc-cycle">
@@ -553,8 +600,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media" id="memorlo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/memorlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name15" class="app-name">Memorlo — 老照片修復與故事</h3>
 <div class="desc-cycle">
@@ -574,8 +623,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="media" id="warplo" data-platform="ios">
 <img class="app-icon" src="assets/icons/warplo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name16" class="app-name">Warplo — 慢動作快動作攝影機</h3>
 <div class="desc-cycle">
@@ -594,8 +645,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="readlo" data-platform="ios">
 <img class="app-icon" src="assets/icons/readlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name17" class="app-name">Readlo — 樂透彩券拍照對獎</h3>
 <div class="desc-cycle">
@@ -614,8 +667,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="tracklo" data-platform="ios">
 <img class="app-icon" src="assets/icons/tracklo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name18" class="app-name">Tracklo — 超商寄件貨態查詢</h3>
 <div class="desc-cycle">
@@ -634,8 +689,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="preplo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/preplo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name19" class="app-name">Preplo — 防災生存教學</h3>
 <div class="desc-cycle">
@@ -655,8 +712,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="pets" id="snifflo" data-platform="android ios">
 <img class="app-icon" src="assets/icons/snifflo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name20" class="app-name">Snifflo — 寵物食品成分掃描</h3>
 <div class="desc-cycle">
@@ -680,8 +739,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="jotlo" data-platform="android">
 <img class="app-icon" src="assets/icons/jotlo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name21" class="app-name">Jotlo — 會 AI 的筆記本</h3>
 <div class="desc-cycle">
@@ -700,8 +761,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="filelo" data-platform="android">
 <img class="app-icon" src="assets/icons/filelo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name22" class="app-name">Filelo — 智能檔案整理器</h3>
 <div class="desc-cycle">
@@ -720,8 +783,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="tools" id="cliplo" data-platform="android">
 <img class="app-icon" src="assets/icons/cliplo.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name23" class="app-name">Cliplo — 剪貼簿與 QR 掃描</h3>
 <div class="desc-cycle">
@@ -740,8 +805,10 @@
 </a>
 </div>
 </div>
+</div>
 <div class="app app-dual" data-category="play" id="blackjackpro" data-platform="android">
 <img class="app-icon" src="assets/icons/blackjackpro.png" alt="" loading="lazy" width="180" height="180">
+<div class="tag">
 <div class="app-body">
 <h3 data-i18n="name24" class="app-name">Blackjack Trainer Pro — 21點專業訓練</h3>
 <div class="desc-cycle">
@@ -758,6 +825,7 @@
 <a class="privacy-link" href="/privacy/blackjack/">
 <span data-i18n="privacy">隱私政策</span>
 </a>
+</div>
 </div>
 </div>
 </div>

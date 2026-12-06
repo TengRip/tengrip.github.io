@@ -38,8 +38,8 @@ test('search, category and platform intersect with recoverable empty state',asyn
 });
 test('featured download anchors reveal products hidden by all filters',async()=>{
  const {page:p,context}=await page();await p.locator('[data-filter=pets]').click();await p.locator('#platform-filter').selectOption('web');await p.locator('#portfolio-search').fill('no-result');
- assert.equal(await p.locator('#pixzap').isVisible(),false);await p.locator('a.download-jump[href="#pixzap"]').click();await p.waitForFunction(()=>!document.querySelector('#pixzap').closest('[hidden]'));
- assert(await p.locator('#pixzap').isVisible());assert.equal(await p.locator('#portfolio-search').inputValue(),'');assert.equal(await p.locator('#platform-filter').inputValue(),'all');
+ assert.equal(await p.locator('#talklo').isVisible(),false);await p.locator('a.download-jump[href="#talklo"]').click();await p.waitForFunction(()=>!document.querySelector('#talklo').closest('[hidden]'));
+ assert(await p.locator('#talklo').isVisible());assert.equal(await p.locator('#portfolio-search').inputValue(),'');assert.equal(await p.locator('#platform-filter').inputValue(),'all');
  await p.locator('[data-filter=pets]').click();await p.locator('.site-nav a[href="/#web-projects"]').click();assert(await p.locator('#web-projects').isVisible());await context.close();
 });
 test('four languages update titles, product names, state, accessibility labels and persist',async()=>{
@@ -59,8 +59,9 @@ test('responsive layout and menu at 320, 390, 768 and 1440px in four languages',
  await p.setViewportSize({width:390,height:844});await p.locator('[data-language=zh]').click();await p.screenshot({path:path.join(artifacts,'home-mobile.png'),fullPage:true});await p.setViewportSize({width:1440,height:1000});await p.screenshot({path:path.join(artifacts,'home-desktop.png'),fullPage:true});await context.close();
 });
 test('product pages have working downloads, localized metadata and support links',async()=>{
- const {page:p,context}=await page();for(const slug of ['roadguard','pixzap','snifflo']){
-  await p.goto(base+'/apps/'+slug+'/?lang=en');assert.match(await p.title(),new RegExp(slug,'i'));assert.equal(await p.locator('.product-intro .store-links a').count(),2);assert(await p.locator('a[href="/privacy/'+slug+'/"]').isVisible());
+ const {page:p,context}=await page();const expected={roadguard:['roadguard',2],pixzap:['pixzap',2],snifflo:['snifflo',2],talklo:['talklo',2],scooplo:['tank you',1],alleylo:['alleylo',1]};
+ for(const slug of Object.keys(expected)){
+  await p.goto(base+'/apps/'+slug+'/?lang=en');assert.match(await p.title(),new RegExp(expected[slug][0],'i'));assert.equal(await p.locator('.product-intro .store-links a').count(),expected[slug][1]);assert.notEqual(await p.locator('meta[name=description]').getAttribute('content'),'undefined');assert(await p.locator('a[href="/privacy/'+slug+'/"]').isVisible());
   for(const lang of ['zh','en','ja','ko']){await p.locator('[data-language='+lang+']').click();assert.equal(await p.evaluate(()=>[...document.querySelectorAll('[data-i18n]')].some(x=>!x.textContent.trim()||x.textContent.includes('undefined'))),false);for(const width of [320,768,1440]){await p.setViewportSize({width,height:900});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,slug+' '+lang+' '+width);}}
   await p.setViewportSize({width:1440,height:1000});await p.locator('[data-language=zh]').click();await p.screenshot({path:path.join(artifacts,slug+'-desktop.png'),fullPage:true});
  }
