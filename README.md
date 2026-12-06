@@ -4,11 +4,19 @@
 
 **線上網址：** https://tengrip.github.io
 **GitHub repo：** `TengRip/tengrip.github.io`（公開，預設分支 `main`）
-**版次：** v7.4（新增缸好 Tank You 卡片與產品介紹頁）
+**版次：** v8.0（柑仔店貨架改版）
 **日期：** 2026-12-03（台北時間）
 **狀態：** 已上架 26 張 App 卡片、即將推出 0 張（區塊已移除）、網站作品 12 張
 
 ---
+
+## 2026-12-06 v8.0：柑仔店貨架改版
+
+- 外觀全換：薄荷綠磁磚牆、雨遮、櫥窗主視覺（吊招牌＋公告紙＋收銀台）、紙條區塊標題、分類吊牌、木貨架＋紙盒（真實圖示）＋價目牌、印章式商店徽章（紅圓＝App Store、綠方＝Google Play、灰藍虛線＝審核中）、Web 工具便條、洗石子關於區。素材 Codex 生圖、`assets/shop/`（WebP 608 KB，首頁實際只載一張主場景）；文字全為 HTML，四語照舊。
+- 精選換成 Talklo／缸好／Alleylo；新增產品頁 `apps/talklo/`、`apps/alleylo/`（四語；Talklo 文案不提真人/deepfake），sitemap 同步；Talklo、Alleylo 卡片加「了解產品」。
+- 修舊 bug：缸好產品頁 meta description 顯示 undefined（缺 `scooploSummary`）。
+- og-cover 重新合成、favicon 改 `favicon-32.png`、apple-touch-icon 換新；隱私頁與 app-ads.txt 未動。
+- 測試：精選跳轉改測 Talklo、產品頁測試擴到 6 頁並檢查描述非 undefined；`npm test` 8/8。改版計畫與 Codex 交接單在 repo 外 `D:\Claude Code Project	engrip-site-redesign\`。
 
 ## 2026-12-06 v7.4：新增缸好 Tank You 卡片與產品介紹頁
 
