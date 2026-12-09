@@ -14,34 +14,37 @@
 </head>
 <body>
   <h1>Filelo 隱私權政策</h1>
-  <p><strong>最後更新：2026 年 6 月 16 日</strong></p>
+  <p><strong>最後更新：2026 年 12 月 9 日</strong></p>
   <p>感謝您使用 Filelo（以下簡稱「本應用程式」）。本政策說明我們如何處理您的資料。</p>
 
   <h2>1. 我們收集的資料</h2>
-  <p>本應用程式在您的裝置上本機運作，<strong>不會收集或上傳任何個人識別資料</strong>。</p>
+  <p>檔案的掃描、分類與整理在您的裝置上進行。以下情況會有資料傳出裝置：Pro 版的 AI 智慧命名，以及免費版的廣告。</p>
   <ul>
-    <li><strong>裝置儲存空間：</strong>本應用程式需要存取您的 Downloads 資料夾及所選資料夾，用於掃描、分類與整理檔案。所有操作均在本機完成，檔案不會上傳至任何伺服器。</li>
-    <li><strong>AI 功能（Pro）：</strong>啟用 AI 命名功能時，僅傳送檔名文字（非檔案本身）至 OpenAI API 進行分析，不含任何個人識別資訊。</li>
+    <li><strong>裝置儲存空間：</strong>本應用程式需要存取您的 Downloads 資料夾及所選資料夾，用於掃描、分類與整理檔案。除下列 AI 智慧命名外，檔案不會上傳。</li>
+    <li><strong>AI 智慧命名（Pro）：</strong>掃描時會傳送部分檔案的<strong>檔名</strong>，以及最多 15 張<strong>圖片本身</strong>（例如照片、截圖），經由我們的中繼伺服器（架設於 Vercel）交給 OpenAI 處理；OpenAI 忙碌或失敗時改由 Google Gemini 處理。圖片中可能含有個人資訊。我們的中繼伺服器只做轉送，不儲存檔名或圖片；AI 服務商如何處理資料，依其各自的政策。自 1.1.5 版起，需經您同意才會傳送，並可隨時在「設定」關閉；較舊版本的 Pro 版在掃描時會自動傳送，建議更新。</li>
     <li><strong>廣告（免費版）：</strong>本應用程式免費版使用 Google AdMob 顯示廣告。AdMob 可能根據 Google 的隱私權政策收集廣告識別碼等資料。</li>
-    <li><strong>應用程式內購買：</strong>Pro 版本的購買透過 Google Play 及 RevenueCat 處理，本應用程式不儲存您的付款資訊。</li>
+    <li><strong>應用程式內購買：</strong>Pro 版本的購買透過 Google Play 處理，本應用程式不儲存您的付款資訊。</li>
   </ul>
 
   <h2>2. 我們如何使用資料</h2>
   <ul>
     <li>掃描並整理您指定資料夾中的檔案</li>
     <li>偵測重複檔案（MD5 雜湊值計算，在本機進行）</li>
+    <li>建議更清楚的檔名（Pro 版 AI 智慧命名）</li>
     <li>顯示廣告（免費版）</li>
     <li>驗證應用程式內購買</li>
   </ul>
 
   <h2>3. 資料儲存</h2>
-  <p>所有整理記錄（待刪清單 filelo_trash.json）儲存於您裝置的本機儲存空間，不會同步至雲端。</p>
+  <p>整理記錄（例如待刪清單、最近一次整理的復原紀錄）儲存於您裝置的本機儲存空間，不會同步至雲端。</p>
 
   <h2>4. 第三方服務</h2>
   <ul>
     <li><strong>Google AdMob：</strong><a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a></li>
-    <li><strong>RevenueCat：</strong><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat 隱私權政策</a></li>
+    <li><strong>Google Play（應用程式內購買）：</strong><a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a></li>
     <li><strong>OpenAI（AI 功能，Pro）：</strong><a href="https://openai.com/privacy" target="_blank">OpenAI 隱私權政策</a></li>
+    <li><strong>Google Gemini（AI 功能備援，Pro）：</strong><a href="https://ai.google.dev/gemini-api/terms" target="_blank">Gemini API 條款</a></li>
+    <li><strong>Vercel（中繼伺服器）：</strong><a href="https://vercel.com/legal/privacy-policy" target="_blank">Vercel 隱私權政策</a></li>
   </ul>
 
   <h2>5. 兒童隱私</h2>
