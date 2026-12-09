@@ -127,7 +127,7 @@
 
     <p style="margin-top:16px;"><strong>Google Play 應用程式內購買（IAP）</strong></p>
     <p>
-      購買 Pro 版時，交易由 Google Play 處理。本應用程式不收集、不儲存任何付款資訊。
+      購買 Pro 版時，交易由 Google Play 處理。本應用程式不收集、不儲存任何付款資訊。為確認 Pro 版資格，App 會將 Google Play 提供的購買憑證（purchase token）透過加密連線（HTTPS）送到我們在 Google Cloud Run 上的購買驗證伺服器，由伺服器向 Google Play 查詢該筆購買是否有效；送出的內容僅有購買憑證，不含姓名、帳號、裝置識別碼等個人資料，驗證完成後不另外留存。
       相關資料的處理請參閱 <a href="https://play.google.com/about/play-terms/" target="_blank">Google Play 服務條款</a>。
     </p>
   </section>
@@ -136,7 +136,7 @@
     <h2>應用程式權限說明</h2>
     <p>本應用程式申請以下權限：</p>
     <ul>
-      <li><strong>INTERNET：</strong>用於載入廣告及 Google Play 購買驗證。</li>
+      <li><strong>INTERNET：</strong>用於載入廣告，以及將購買憑證送至驗證伺服器確認 Pro 版資格。</li>
       <li><strong>com.android.vending.BILLING：</strong>用於處理 Google Play 應用程式內購買。</li>
       <li><strong>WAKE_LOCK：</strong>用於遊戲進行中防止螢幕自動關閉。</li>
     </ul>
@@ -213,7 +213,7 @@
 
     <p style="margin-top:16px;"><strong>Google Play In-App Purchase (IAP)</strong></p>
     <p>
-      Purchases of the Pro version are processed by Google Play. The App does not collect or store any payment information.
+      Purchases of the Pro version are processed by Google Play. The App does not collect or store any payment information. To confirm Pro eligibility, the App sends the purchase token provided by Google Play over HTTPS to our purchase-verification server on Google Cloud Run, which checks with Google Play whether the purchase is valid. Only the purchase token is sent. No name, account, or device identifier is included, and nothing is retained after verification.
       Please refer to the <a href="https://play.google.com/about/play-terms/" target="_blank">Google Play Terms of Service</a> for how your data is handled during transactions.
     </p>
   </section>
@@ -222,7 +222,7 @@
     <h2>App Permissions</h2>
     <p>The App requests the following permissions:</p>
     <ul>
-      <li><strong>INTERNET:</strong> Used to load ads and verify Google Play purchases.</li>
+      <li><strong>INTERNET:</strong> Used to load ads and to send the purchase token to the verification server to confirm Pro eligibility.</li>
       <li><strong>com.android.vending.BILLING:</strong> Used to process Google Play in-app purchases.</li>
       <li><strong>WAKE_LOCK:</strong> Used to prevent the screen from sleeping during gameplay.</li>
     </ul>
@@ -252,7 +252,7 @@
 
 </div>
 
-<p class="updated">Last updated / 最後更新：2026-05-09</p>
+<p class="updated">Last updated / 最後更新：2026-12-09</p>
 
 <footer>
   &copy; 2026 MaxTeng · Blackjack Trainer Pro · <a href="mailto:ripteng@gmail.com">ripteng@gmail.com</a>

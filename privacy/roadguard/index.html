@@ -108,8 +108,9 @@
     <h2>應用程式權限說明</h2>
     <p>本應用程式僅申請以下必要權限：</p>
     <ul>
-      <li><strong>READ_MEDIA_VIDEO（Android 13+）/ READ_EXTERNAL_STORAGE（Android 12 以下）：</strong>用於從裝置讀取您選擇的影片檔案，僅在您主動選擇影片時使用。</li>
+      <li><strong>影片選取：</strong>Android 使用系統的檔案選擇器讀取您主動選取的影片，本應用程式不申請常駐的媒體讀取權限；iOS 需要相簿權限，僅用於讓您選取要分析的影片。</li>
       <li><strong>WRITE_EXTERNAL_STORAGE（Android 9 以下）：</strong>用於將截圖及處理後的影片儲存至裝置相簿。</li>
+      <li><strong>相機與麥克風（iOS）：</strong>僅在您選擇「現場拍攝影片」作為素材時使用，影像與聲音只儲存在您的裝置上，不會上傳。</li>
     </ul>
     <p>上述權限僅用於應用程式核心功能，不用於任何其他用途。</p>
   </section>
@@ -126,8 +127,15 @@
   </section>
 
   <section>
+    <h2>應用程式內購買</h2>
+    <p>
+      升級 Pro 版的付款由 Google Play（Android）或 App Store（iOS）處理，付款資訊由 Google 或 Apple 保管，我們無法存取。本應用程式只會在您的裝置上記錄購買狀態，不另外蒐集購買資料。
+    </p>
+  </section>
+
+  <section>
     <h2>第三方分享</h2>
-    <p>本應用程式不與任何第三方分享您的個人資料或媒體內容。</p>
+    <p>本應用程式不與任何第三方分享您的個人資料或媒體內容。當您選擇前往警察機關的檢舉網站時，App 會以手機的瀏覽器開啟該網站，之後您在該網站輸入或上傳的內容由該網站依其政策處理，不會經過本應用程式。</p>
   </section>
 
   <section>
@@ -177,8 +185,9 @@
     <h2>App Permissions</h2>
     <p>The App requests only the following necessary permissions:</p>
     <ul>
-      <li><strong>READ_MEDIA_VIDEO (Android 13+) / READ_EXTERNAL_STORAGE (Android 12 and below):</strong> Used to read video files you select from your device. Only accessed when you actively choose a video.</li>
+      <li><strong>Video selection:</strong> On Android, the App reads videos you actively choose through the system file picker and does not request a persistent media-read permission. On iOS, photo library access is used only to let you pick the video to analyze.</li>
       <li><strong>WRITE_EXTERNAL_STORAGE (Android 9 and below):</strong> Used to save screenshots and processed videos to your device gallery.</li>
+      <li><strong>Camera and microphone (iOS):</strong> Used only when you choose to record a video on the spot as source material. Image and sound stay on your device and are not uploaded.</li>
     </ul>
     <p>These permissions are used solely for the App's core functionality and for no other purpose.</p>
   </section>
@@ -196,8 +205,15 @@
   </section>
 
   <section>
+    <h2>In-App Purchases</h2>
+    <p>
+      Payments for the Pro upgrade are processed by Google Play (Android) or the App Store (iOS). Payment information is held by Google or Apple and is not accessible to us. The App only records the purchase status on your device and collects no other purchase data.
+    </p>
+  </section>
+
+  <section>
     <h2>Third-Party Sharing</h2>
-    <p>The App does not share your personal data or media content with any third parties.</p>
+    <p>The App does not share your personal data or media content with any third parties. When you choose to go to a police agency's reporting website, the App opens it in your phone's browser; anything you enter or upload there is handled by that website under its own policy and does not pass through the App.</p>
   </section>
 
   <section>
@@ -218,7 +234,7 @@
 
 </div>
 
-<p class="updated">Last updated / 最後更新：2026-05-01</p>
+<p class="updated">Last updated / 最後更新：2026-12-09</p>
 
 <footer>
   &copy; 2026 MaxTeng · RoadGuard · <a href="mailto:ripteng@gmail.com">ripteng@gmail.com</a>
