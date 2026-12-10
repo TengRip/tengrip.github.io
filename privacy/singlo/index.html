@@ -59,7 +59,7 @@
 </header>
 
 <main>
-  <p class="updated">Last updated: June 2026</p>
+  <p class="updated">Last updated: December 10, 2026</p>
 
   <p>
     Singlo ("we", "our", or "the App") is a mobile karaoke tool that lets you
@@ -73,17 +73,22 @@
   <ul>
     <li>
       <strong>Audio files you import</strong> – Stored only on your device. When you
-      request AI subtitle generation, the audio file is securely transmitted to
-      OpenAI's Whisper API for transcription, then immediately discarded by the server.
+      request AI subtitle generation, a compressed copy of the audio is sent over HTTPS
+      through our relay server (hosted on Vercel) to a speech-recognition provider:
+      <strong>Groq</strong> (primary), with <strong>OpenAI</strong> or
+      <strong>Replicate</strong> as backups. Our relay server does not store your audio.
+      These providers process it to return the transcript and may keep it for a limited
+      time under their own policies (for example, for abuse monitoring).
     </li>
     <li>
       <strong>Song title / artist name</strong> – Sent to lrclib.net to search for
       existing synchronized lyrics. No personal information is attached.
     </li>
     <li>
-      <strong>Lyrics text</strong> – If you request translation, the lyric text is
-      sent to OpenAI's API (GPT-4o mini) and returned as translated text. No audio
-      is involved at this step.
+      <strong>Lyrics text</strong> – If you request translation or lyric correction
+      (e.g. fixing mis-heard words), the recognized lyric text is sent through our relay
+      server to <strong>Google Gemini</strong> (with OpenAI as a backup) and returned as
+      corrected or translated text. No audio is involved at this step.
     </li>
     <li>
       <strong>Subscription status</strong> – Managed locally and via RevenueCat, a
@@ -93,7 +98,13 @@
     <li>
       <strong>Advertising identifiers</strong> – If you choose to watch rewarded ads,
       Google AdMob may collect advertising identifiers and usage data in accordance
-      with Google's privacy policy.
+      with Google's privacy policy. On iOS, we ask for your permission (App Tracking
+      Transparency) before any tracking; you can decline.
+    </li>
+    <li>
+      <strong>Usage limits</strong> – To prevent abuse, our relay server keeps a
+      temporary daily request counter and standard server logs (such as IP address and
+      time). These contain no audio or lyrics.
     </li>
   </ul>
 
@@ -102,7 +113,8 @@
     <li>All your songs, generated subtitles, and translation caches are stored
     <strong>locally on your device</strong> only.</li>
     <li>We do not operate a cloud database for user content.</li>
-    <li>Deleting the app removes all locally stored data.</li>
+    <li>Deleting the app removes all locally stored data. Copies may remain in your own
+    device backups (iCloud / Google) until those backups are deleted.</li>
   </ul>
 
   <h2>3. Third-Party Services</h2>
@@ -110,10 +122,30 @@
   policies for details on how they handle data:</p>
   <ul>
     <li>
-      <strong>OpenAI</strong> (Whisper &amp; GPT-4o mini) –
+      <strong>Groq</strong> (speech recognition) –
+      <a href="https://groq.com/privacy-policy/" target="_blank">groq.com/privacy-policy</a>
+    </li>
+    <li>
+      <strong>OpenAI</strong> (speech recognition / text backup) –
       <a href="https://openai.com/policies/privacy-policy" target="_blank">
         openai.com/policies/privacy-policy
       </a>
+    </li>
+    <li>
+      <strong>Replicate</strong> (speech recognition backup) –
+      <a href="https://replicate.com/privacy" target="_blank">replicate.com/privacy</a>
+    </li>
+    <li>
+      <strong>Google Gemini</strong> (lyric translation and correction) –
+      <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>
+    </li>
+    <li>
+      <strong>Vercel</strong> (hosting of our relay server) –
+      <a href="https://vercel.com/legal/privacy-policy" target="_blank">vercel.com/legal/privacy-policy</a>
+    </li>
+    <li>
+      <strong>Upstash</strong> (temporary usage counters) –
+      <a href="https://upstash.com/trust/privacy.pdf" target="_blank">upstash.com</a>
     </li>
     <li>
       <strong>lrclib.net</strong> (synchronized lyrics database) –
@@ -144,7 +176,7 @@
   <p>
     Since Singlo does not maintain a server-side database of your personal data,
     most data is controlled entirely by you on your device. For data processed by
-    third-party services (OpenAI, RevenueCat, AdMob), please contact those services
+    third-party services (Groq, OpenAI, Replicate, Google, RevenueCat, AdMob), please contact those services
     directly regarding data deletion or access requests.
   </p>
 
