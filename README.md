@@ -4,11 +4,15 @@
 
 **線上網址：** https://tengrip.github.io
 **GitHub repo：** `TengRip/tengrip.github.io`（公開，預設分支 `main`）
-**版次：** v8.0（柑仔店貨架改版）
-**日期：** 2026-12-03（台北時間）
+**版次：** v8.1（缸好、Alleylo 補 Google Play）
+**日期：** 2026-12-20（台北時間）
 **狀態：** 已上架 26 張 App 卡片、即將推出 0 張（區塊已移除）、網站作品 12 張
 
 ---
+
+## 2026-12-20 v8.1：缸好、Alleylo 補 Google Play 按鈕
+
+- 兩支 Android 正式版已公開（商店頁 200、標題正確）：首頁卡片與 `apps/scooplo/`、`apps/alleylo/` 加 Google Play 按鈕；測試同步（兩支產品頁改為 2 個商店連結）；`npm test` 8/8。
 
 ## 2026-12-06 v8.0：柑仔店貨架改版
 

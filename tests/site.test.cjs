@@ -59,7 +59,7 @@ test('responsive layout and menu at 320, 390, 768 and 1440px in four languages',
  await p.setViewportSize({width:390,height:844});await p.locator('[data-language=zh]').click();await p.screenshot({path:path.join(artifacts,'home-mobile.png'),fullPage:true});await p.setViewportSize({width:1440,height:1000});await p.screenshot({path:path.join(artifacts,'home-desktop.png'),fullPage:true});await context.close();
 });
 test('product pages have working downloads, localized metadata and support links',async()=>{
- const {page:p,context}=await page();const expected={roadguard:['roadguard',2],pixzap:['pixzap',2],snifflo:['snifflo',2],talklo:['talklo',2],scooplo:['tank you',1],alleylo:['alleylo',1]};
+ const {page:p,context}=await page();const expected={roadguard:['roadguard',2],pixzap:['pixzap',2],snifflo:['snifflo',2],talklo:['talklo',2],scooplo:['tank you',2],alleylo:['alleylo',2]};
  for(const slug of Object.keys(expected)){
   await p.goto(base+'/apps/'+slug+'/?lang=en');assert.match(await p.title(),new RegExp(expected[slug][0],'i'));assert.equal(await p.locator('.product-intro .store-links a').count(),expected[slug][1]);assert.notEqual(await p.locator('meta[name=description]').getAttribute('content'),'undefined');assert(await p.locator('a[href="/privacy/'+slug+'/"]').isVisible());
   for(const lang of ['zh','en','ja','ko']){await p.locator('[data-language='+lang+']').click();assert.equal(await p.evaluate(()=>[...document.querySelectorAll('[data-i18n]')].some(x=>!x.textContent.trim()||x.textContent.includes('undefined'))),false);for(const width of [320,768,1440]){await p.setViewportSize({width,height:900});assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true,slug+' '+lang+' '+width);}}
