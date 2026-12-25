@@ -179,6 +179,7 @@ npm test
 
 | 版次 | 日期 | 說明 |
 |---|---|---|
+| v8.2 | 2026-12-25 | Readlo、Tracklo 補 Google Play 按鈕；缸好、Alleylo、Readlo、Tracklo 的平台標記改成 Android＋iOS（原本用 Android 篩選會看不到）。 |
 | v6.6 | 2026-10-23 | Polylo 隱私政策補 `#delete` 刪除資料步驟（Play 資料安全性刪除網址用）。 |
 | v6.4 | 2026-10-23 | 新增 `config/alleylo/unlocks.json`：Alleylo 依下載量開放場景的遠端設定（installs、forceUnlocked、updatedAt）。未改首頁與隱私政策。 |
 | v6.3 | 2026-10-22 | Spendlo 1.2.0 隱私政策同步：修正舊的無廣告宣稱，補 AdMob／ATT、Gemini 主服務／OpenAI 備援、安裝 ID／IP／Upstash 限流、本機退款紀錄／通知、內購、刪除與第三方政策連結，附英文摘要。0af1bd7、ff3aa06 已推送並部署；公開頁與政策連結 HTTP 200。補記 App 08:08 送審與退稅網站 0.15.0 部署關聯。 |
