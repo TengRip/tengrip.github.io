@@ -768,6 +768,8 @@ platform?.addEventListener('change',renderResults);
 clear?.addEventListener('click',()=>{resetFilters();search.focus();});
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{category=button.dataset.filter;renderResults();}));
 document.querySelectorAll('[data-language]').forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
+// iPhone／iPad 訪客點圖示或名稱時改開 App Store（iPad 會自稱 Mac，用觸控點數分辨）
+if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))document.querySelectorAll('a[data-ios-href]').forEach(link=>link.setAttribute('href',link.dataset.iosHref));
 let saved;try{saved=localStorage.getItem('maxteng-language');}catch{}
 const requested=new URLSearchParams(location.search).get('lang');
 setLanguage(Object.hasOwn(copy,requested)?requested:saved);

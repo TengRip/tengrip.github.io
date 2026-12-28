@@ -75,3 +75,18 @@ test('reduced motion, sitemap, metadata and JavaScript errors',async()=>{
  const sitemap=await (await p.request.get(base+'/sitemap.xml')).text();for(const m of sitemap.matchAll(new RegExp('<loc>https://tengrip[.]github[.]io(.*?)</loc>','g'))){assert.equal((await p.request.get(base+m[1])).status(),200,m[1]);}
  assert.deepEqual(errors,[]);await context.close();
 });
+// 圖示與名稱都要真的點得到（沒被蓋住），iPhone 訪客要被帶去 App Store
+test('app icon and name open the product page or the right store',async()=>{
+ for(const ios of [false,true]){
+  const {page:p,context}=await page(ios?{viewport:{width:390,height:844},hasTouch:true,isMobile:true,userAgent:'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1'}:{});
+  const cards=await p.locator('.app-grid .app').evaluateAll(xs=>xs.map(card=>{
+   const links=[card.querySelector('.app-open'),card.querySelector('.app-name a')];
+   const hit=links.every(a=>{a.scrollIntoView({block:'center',behavior:'instant'});const r=a.getClientRects()[0];const t=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return t===a||a.contains(t);});
+   return {id:card.id,hit,hrefs:links.map(a=>a.getAttribute('href')),detail:!!card.querySelector('.detail-link'),apple:!!card.querySelector('.store-badge[href*="apps.apple"]'),play:!!card.querySelector('.store-badge[href*="play.google"]')};
+  }));
+  assert.equal(cards.length,27);
+  for(const c of cards){assert(c.hit,c.id+' 點不到');assert.equal(c.hrefs[0],c.hrefs[1],c.id);
+   assert(c.hrefs[0].includes(c.detail?'/apps/':(ios&&c.apple)||!c.play?'apps.apple.com':'play.google.com'),c.id+' '+c.hrefs[0]);}
+  await context.close();
+ }
+});

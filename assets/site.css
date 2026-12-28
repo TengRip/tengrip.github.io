@@ -148,7 +148,11 @@ input::placeholder{color:#6b7468}
 .app-grid .app:nth-child(6n+5){background-image:url(/assets/shop/box-5.webp),url(/assets/shop/shelf-plank.webp)}
 .app-grid .app:nth-child(6n+6){background-image:url(/assets/shop/box-6.webp),url(/assets/shop/shelf-plank.webp)}
 /* App 圖示貼在紙盒正面（盒子 112px 寬時，圖示區在 x≈20、y≈34、64px） */
-.app-grid .app-icon{position:absolute;top:35px;left:calc(50% - 36px);width:64px;height:64px;margin:0;border-radius:12px;object-fit:cover;transition:transform .15s}
+/* 整個紙盒都能點；圖示位置跟以前一樣 */
+.app-open{position:absolute;top:0;left:calc(50% - 56px);width:112px;height:122px}
+.app-name a{color:inherit;text-decoration:none}
+.app-name a:hover{text-decoration:underline;text-underline-offset:3px}
+.app-grid .app-icon{position:absolute;top:35px;left:20px;width:64px;height:64px;margin:0;border-radius:12px;object-fit:cover;transition:transform .15s}
 .app-grid .app:hover .app-icon{transform:translateY(-2px)}
 /* 價目牌：麻繩從層板垂下，中間打孔 */
 .tag{position:relative;flex:1;display:flex;flex-direction:column;margin:20px 8px 0;padding:24px 16px 10px;background:var(--paper);border:1px solid var(--paper-edge);box-shadow:var(--hard-shadow)}
