@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "talklo",
+    "name": "Talklo",
+    "developer": "MaxTeng",
+    "own": true,
+    "category": "影像",
+    "summary": "一張照片加一段台詞，讓貓狗和動漫角色開口說話，自動做出嘴型同步的短影片。",
+    "icon": "/assets/icons/talklo.png",
+    "ios": "https://apps.apple.com/tw/app/talklo/id6791154789",
+    "android": "https://play.google.com/store/apps/details?id=com.maxteng.talklo",
+    "threads": "",
+    "page": "/apps/talklo/",
+    "added": "2027-01-01"
+  },
+  {
+    "slug": "scooplo",
+    "name": "缸好 Tank You",
+    "developer": "MaxTeng",
+    "own": true,
+    "category": "遊戲",
+    "summary": "打開手機就是會呼吸的小魚缸：夜市撈金魚、配種收藏、佈置缸景，離線也能靜靜看魚。",
+    "icon": "/assets/icons/scooplo.png",
+    "ios": "https://apps.apple.com/tw/app/id6842832956",
+    "android": "https://play.google.com/store/apps/details?id=com.maxteng.scooplo",
+    "threads": "",
+    "page": "/apps/scooplo/",
+    "added": "2027-01-01"
+  },
+  {
+    "slug": "alleylo",
+    "name": "Alleylo 巷貓救援隊",
+    "developer": "MaxTeng",
+    "own": true,
+    "category": "遊戲",
+    "summary": "走進手繪的台灣巷弄，用 TNR 照顧街貓，一隻一隻幫牠們找到家。",
+    "icon": "/assets/icons/alleylo.png",
+    "ios": "https://apps.apple.com/tw/app/id6840238135",
+    "android": "https://play.google.com/store/apps/details?id=com.maxteng.alleylo",
+    "threads": "",
+    "page": "/apps/alleylo/",
+    "added": "2027-01-01"
+  }
+]

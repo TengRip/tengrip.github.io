@@ -1,0 +1,24 @@
+/* 作品牆專用樣式；顏色和紙張質感沿用 assets/site.css */
+.indie-nav{order:2;margin-left:auto;font-size:14px;font-weight:700}
+.indie-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;background:var(--paper);border:1px solid var(--paper-edge)}
+.section-heading h1{font-size:clamp(26px,4vw,38px)}
+.work-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.work-filter button{min-width:80px;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:800;cursor:pointer}
+.work-filter button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:var(--paper)}
+.work-list{list-style:none;margin:0 0 32px;padding:0;display:grid;gap:18px}
+.work{display:flex;gap:18px;padding:20px 24px;background:var(--paper);border:1px solid var(--paper-edge);box-shadow:var(--hard-shadow);scroll-margin-top:20px}
+.work-icon{width:72px;height:72px;flex:none;border-radius:16px}
+.work-body{min-width:0;overflow-wrap:anywhere}
+.work h2{font-size:22px}
+.work-meta{margin:2px 0 0;font-size:13px;color:var(--ink-soft)}
+.work-meta strong{color:var(--red)}
+.work-summary{margin:10px 0 12px;font-size:15px;line-height:1.8}
+.work-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.work-links a{display:inline-flex;align-items:center;min-height:44px}
+.work-links .detail-link{font-size:13px;font-weight:800;text-decoration:none}
+@media (max-width:520px){.work{gap:12px;padding:16px}.work-icon{width:52px;height:52px;border-radius:12px}}
+
+.submit-template{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;padding:14px 16px;background:#fbfaf6;border:2px dashed #8b8371;font:inherit;font-size:14px;line-height:1.9}
+.submit-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.copy-template{min-height:44px;padding:0 18px;border:0;background:var(--btn);color:var(--paper);font-weight:800;cursor:pointer}
+.copy-status{min-height:1.4em}

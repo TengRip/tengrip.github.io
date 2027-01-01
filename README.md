@@ -4,9 +4,19 @@
 
 **線上網址：** https://tengrip.github.io
 **GitHub repo：** `TengRip/tengrip.github.io`（公開，預設分支 `main`）
-**版次：** v8.3（App 圖示與名稱可以點）
-**日期：** 2026-12-28（台北時間）
+**版次：** v8.4（開發者作品牆 /indie/）
+**日期：** 2027-01-01（台北時間）
 **狀態：** 已上架 27 張 App 卡片、即將推出 0 張（區塊已移除）、網站作品 12 張
+
+---
+
+## 2027-01-01 v8.4：獨立開發者作品牆 `/indie/`
+
+- 資料在 `indie/works.json`，改完執行 `node scripts/build-indie.cjs` 重新產生 `indie/index.html`（不要手改 html）。開張先放自己的 Talklo／缸好／Alleylo。
+- 1/1 改為開放投稿（Email，主旨含「作品投稿」），頁面有一鍵複製範例；每週最多收 2 款；支援 `web` 網頁版連結。
+- 收錄同意紀錄**不要**放進這個公開 repo。
+- 首頁選單加入口（四語）、`sitemap.xml` 加 `/indie/`。作品牆頁本身只有繁體中文。
+- 驗過：320／390／1280 寬無溢出、分類篩選、站內與商店連結 200、`npm test` 9/9；沒驗：真手機、Safari。
 
 ---
 
