@@ -16,10 +16,14 @@ for (const w of works) {
   }
   if (slugs.has(w.slug)) throw new Error(`slug 重複：${w.slug}`);
   slugs.add(w.slug);
-  if (!w.ios && !w.android && !w.web) throw new Error(`${w.slug}：商店連結或網頁版網址至少要有一個`);
+  // 還沒上架的作品要寫 status（例如「即將推出」），才可以沒有下載連結
+  if (!w.ios && !w.android && !w.web && !w.status) throw new Error(`${w.slug}：商店連結或網頁版網址至少要有一個`);
   for (const key of ['ios', 'android', 'web', 'threads']) {
     if (w[key] && !w[key].startsWith('https://')) throw new Error(`${w.slug}：${key} 要用 https:// 開頭`);
   }
+  // 影片只收 YouTube，避免別人塞奇怪的網址
+  if (w.video && !/^https:\/\/(youtu\.be\/|(www\.)?youtube\.com\/)/.test(w.video)) throw new Error(`${w.slug}：影片只收 YouTube 連結`);
+  if (w.banner && (!w.banner.startsWith('/') || !fs.existsSync(path.join(root, w.banner)))) throw new Error(`${w.slug}：找不到橫幅 ${w.banner}`);
   if (!w.icon.startsWith('/') || !fs.existsSync(path.join(root, w.icon))) throw new Error(`${w.slug}：找不到圖示 ${w.icon}`);
 }
 
@@ -29,6 +33,7 @@ const submitText = `作品名稱：
 App Store 連結：
 Google Play 連結：
 網頁版網址：
+展示影片（YouTube 連結，可不填）：
 開發者名稱：
 Threads 帳號（可不填）：
 圖示：（請用附件附上，正方形）
@@ -40,13 +45,14 @@ const mailto = `mailto:ripteng@gmail.com?subject=${encodeURIComponent('【作品
 const link = (href, text) => (href ? `<a class="store-badge" href="${esc(href)}" target="_blank" rel="noopener">${text}</a>` : '');
 const categories = [...new Set(works.map((w) => w.category))];
 
-const cards = works.map((w) => `<li class="work" id="${esc(w.slug)}" data-category="${esc(w.category)}">
-<img class="work-icon" src="${esc(w.icon)}" alt="" width="72" height="72" loading="lazy">
+const cards = works.map((w) => `<li class="work${w.featured ? ' featured' : ''}" id="${esc(w.slug)}" data-category="${esc(w.category)}">
+${w.banner ? `<img class="work-banner" src="${esc(w.banner)}" alt="" width="1024" height="500">
+` : ''}<img class="work-icon" src="${esc(w.icon)}" alt="" width="72" height="72" loading="lazy">
 <div class="work-body">
-<h2>${esc(w.name)}</h2>
+${w.featured || w.status ? `<p class="work-tags">${w.featured ? '<span class="tag-main">主推</span>' : ''}${w.status ? `<span>${esc(w.status)}</span>` : ''}</p>\n` : ''}<h2>${esc(w.name)}</h2>
 <p class="work-meta">${esc(w.category)} · ${esc(w.developer)}${w.own ? ' · <strong>站長自己的作品</strong>' : ''}</p>
 <p class="work-summary">${esc(w.summary)}</p>
-<div class="work-links">${link(w.android, 'Google Play')}${link(w.ios, 'App Store')}${link(w.web, '打開網頁版')}${link(w.threads, 'Threads')}${w.page ? `<a class="detail-link" href="${esc(w.page)}">了解更多 →</a>` : ''}</div>
+<div class="work-links">${w.video ? `<a class="video-link" href="${esc(w.video)}" target="_blank" rel="noopener" aria-label="看 ${esc(w.name)} 的影片（YouTube）">▶ 看影片</a>` : ''}${link(w.android, 'Google Play')}${link(w.ios, 'App Store')}${link(w.web, '打開網頁版')}${link(w.threads, 'Threads')}${w.page ? `<a class="detail-link" href="${esc(w.page)}">了解更多 →</a>` : ''}</div>
 </div>
 </li>`).join('\n');
 

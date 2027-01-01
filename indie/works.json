@@ -1,5 +1,23 @@
 [
   {
+    "slug": "leaveanote",
+    "name": "留句話",
+    "developer": "MaxTeng",
+    "own": true,
+    "category": "生活",
+    "summary": "把想說的話錄下來、寫下來，做成一張 QR 卡留給重要的人。這話，是留給你的。",
+    "icon": "/assets/icons/leaveanote.png",
+    "banner": "/indie/leaveanote-banner.jpg",
+    "featured": true,
+    "status": "即將推出",
+    "ios": "",
+    "android": "",
+    "threads": "",
+    "page": "",
+    "video": "https://youtu.be/r3V3ijkuVhs",
+    "added": "2027-01-01"
+  },
+  {
     "slug": "talklo",
     "name": "Talklo",
     "developer": "MaxTeng",
@@ -11,6 +29,7 @@
     "android": "https://play.google.com/store/apps/details?id=com.maxteng.talklo",
     "threads": "",
     "page": "/apps/talklo/",
+    "video": "https://youtu.be/0e_Qc7iT8w8",
     "added": "2027-01-01"
   },
   {
@@ -25,6 +44,7 @@
     "android": "https://play.google.com/store/apps/details?id=com.maxteng.scooplo",
     "threads": "",
     "page": "/apps/scooplo/",
+    "video": "https://youtu.be/gpzQxrqUrtY",
     "added": "2027-01-01"
   },
   {
@@ -39,6 +59,7 @@
     "android": "https://play.google.com/store/apps/details?id=com.maxteng.alleylo",
     "threads": "",
     "page": "/apps/alleylo/",
+    "video": "https://youtu.be/rGA1Zs-GBbI",
     "added": "2027-01-01"
   }
 ]
